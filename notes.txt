@@ -1,0 +1,5 @@
+// instalar para o auto complete do tailwind css funcionar direito
+npm install tailwindcss@latest postcss@latest autoprefixer@latest
+// Usar icones CDN do site https://boxicons.com/
+  copiar isso dentro da tag <Head>  do index.html
+  <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
